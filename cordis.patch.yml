@@ -1,0 +1,4 @@
+- insert:
+    - id: dshm-import-fail-alpha3
+      name: 'dshm-import-fail-alpha3'
+      inject: [clientModules]
